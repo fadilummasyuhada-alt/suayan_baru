@@ -47,8 +47,9 @@
                 </button>
             </div>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto text-end mt-4 bg-success p-3 rounded shadow-lg">
+            <!-- PERUBAHAN DI SINI: Ditambahkan position-absolute dan pengaturan posisi -->
+            <div class="collapse navbar-collapse position-absolute" style="top: 75px; right: 15px; width: 250px;" id="navbarNav">
+                <ul class="navbar-nav w-100 text-end bg-success p-3 rounded shadow-lg">
                     <li class="nav-item border-bottom border-light mb-2 pb-2">
                         <a class="nav-link text-white fw-semibold" href="data_warga.php">Data Penduduk</a>
                     </li>
@@ -56,13 +57,13 @@
                         <a class="nav-link text-white fw-semibold" href="tambah_data.php">Pendaftaran Warga</a>
                     </li>
                     <li class="nav-item border-bottom border-light mb-2 pb-2">
-                        <a class="nav-link text-white fw-semibold" href="#">Berita Desa</a>
+                        <a class="nav-link text-white fw-semibold" href="berita.php">Berita Desa</a>
                     </li>
                     <li class="nav-item border-bottom border-light mb-2 pb-2">
-                        <a class="nav-link text-white fw-semibold" href="#">Program Kerja</a>
+                        <a class="nav-link text-white fw-semibold" href="program_kerja.php">Program Kerja</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-white fw-semibold" href="#">Profil Nagari</a>
+                        <a class="nav-link text-white fw-semibold" href="profil.php">Profil Nagari</a>
                     </li>
                 </ul>
             </div>
