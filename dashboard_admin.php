@@ -38,9 +38,9 @@ $jml_warga = mysqli_num_rows($query_warga);
                     Halo, <?php echo $_SESSION['nama_admin']; ?>!
                 </span>
                 
-                <!-- TAMBAHKAN TOMBOL INI -->
-                <a href="admin_berita.php" class="btn btn-outline-info btn-sm me-3">Kelola Berita Desa</a>
+                <a href="admin_warga.php" class="btn btn-outline-warning btn-sm me-2">Kelola Penduduk</a>
                 
+                <a href="admin_berita.php" class="btn btn-outline-info btn-sm me-3">Kelola Berita Desa</a>
                 <a href="logout.php" class="btn btn-outline-danger btn-sm">Logout</a>
             </div>
         </div>

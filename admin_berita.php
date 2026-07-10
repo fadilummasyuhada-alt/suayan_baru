@@ -69,7 +69,7 @@ include 'koneksi.php';
                                     <td class="text-center"><?php echo date('d-m-Y', strtotime($data['tanggal_publikasi'])); ?></td>
                                     <td class="text-center">
                                         <!-- Tombol hapus sementara dibuat alert saja, bisa dikembangkan nanti -->
-                                        <button class="btn btn-outline-danger btn-sm" onclick="alert('Fitur hapus segera hadir!')">Hapus</button>
+                                        <a href="hapus_berita.php?id=<?php echo $data['id_berita']; ?>" class="btn btn-outline-danger btn-sm" onclick="return confirm('Yakin ingin menghapus berita ini secara permanen?');">Hapus</a>
                                     </td>
                                 </tr>
                             <?php
